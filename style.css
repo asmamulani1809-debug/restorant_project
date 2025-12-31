@@ -1,0 +1,64 @@
+body,
+html {
+  margin: 0;
+  padding: 0;
+}
+
+.bg-transperent {
+  background: transparent !important;
+}
+
+.hero-section {
+  background: url("img/bg_hr.png") center/cover no-repeat;
+  height: 100vh;
+}
+
+.founded-section {
+  background-color: #0b0b0b;
+}
+
+
+.object-fit-cover {
+  object-fit: cover;
+}
+
+
+
+
+.sixth-section {
+  width: 100%;
+  background-color: #0b0b0b;
+}
+
+
+.sixth-left-img {
+  height: 100vh;
+  background-image: url("https://patiotime.loftocean.com/demo5/wp-content/uploads/sites/8/2022/05/geraldine-lewa-axgXb6_Tz3I-unsplash-600x900.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+.sixth-content {
+  height: 50vh;
+  padding: 60px;
+  background-color: #0b0b0b;
+}
+
+
+.sixth-right-img {
+  height: 50vh;
+  background-image: url("https://patiotime.loftocean.com/demo5/wp-content/uploads/sites/8/2022/05/cyprien-delaporte-RonGQFUO54o-unsplash-600x450.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+
+@media (max-width: 768px) {
+
+  .sixth-left-img,
+  .sixth-content,
+  .sixth-right-img {
+    height: 50vh;
+  }
+}
